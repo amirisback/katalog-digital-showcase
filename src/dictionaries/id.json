@@ -1,7 +1,7 @@
 {
   "common": {
-    "appName": "Amir App",
-    "loading": "Memuat...",
+    "appName": "KaryaJahit Konveksi",
+    "loading": "Memuat katalog...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
     "back": "Kembali",
@@ -19,8 +19,8 @@
   },
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
-    "contact": "Kontak",
+    "about": "Cara Order",
+    "contact": "Konsultasi WA",
     "menu": "Menu",
     "language": "Bahasa"
   },
@@ -31,28 +31,28 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "KaryaJahit Konveksi",
+    "subtitle": "Produksi Seragam, Kaos & Jaket Custom Tanpa Ribet",
+    "description": "Katalog digital transparan dengan rincian bahan, MOQ rendah, simulasi harga grosir otomatis, dan konsultasi langsung ke tim produksi via WhatsApp.",
+    "templates": "Katalog Produk",
+    "learning": "Kalkulator Estimasi",
+    "deployNow": "Lihat Katalog",
+    "documentation": "Hitung Estimasi"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "KaryaJahit Konveksi — Katalog Seragam, Kaos & Jaket Custom",
+    "description": "Katalog digital konveksi seragam kerja, kaos sablon, polo bordir, jaket komunitas, dan totebag custom dengan estimasi harga grosir dan order langsung via WhatsApp."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau produk katalog yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
-    "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
+    "serverErrorDescription": "Terjadi kendala pada sistem. Silakan muat ulang atau coba beberapa saat lagi.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} KaryaJahit Konveksi. Semua hak dilindungi.",
+    "madeWith": "Diproduksi dengan standar QC bengkel"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",

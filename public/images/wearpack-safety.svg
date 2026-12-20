@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#F5F1EA"/>
+  <rect x="32" y="32" width="736" height="536" rx="18" fill="#FAF8F4" stroke="#E5DFD5" stroke-width="2"/>
+  <g transform="translate(150, 68)">
+    <ellipse cx="250" cy="444" rx="160" ry="16" fill="#DDD5C8" opacity="0.65"/>
+    <!-- Safety Workwear Shirt/Jacket -->
+    <path d="M150 56 L198 38 L302 38 L350 56 L444 152 L456 356 L406 368 L374 202 L360 416 C360 422 354 428 346 428 H154 C146 428 140 422 140 416 L126 202 L94 368 L44 356 L56 152 Z" fill="#1E3A5F" stroke="#0F223B" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- High-vis upper yoke -->
+    <path d="M150 56 L198 38 L302 38 L350 56 L396 104 L368 158 H132 L104 104 Z" fill="#C2410C" stroke="#0F223B" stroke-width="2.5"/>
+    <!-- Stand collar -->
+    <rect x="198" y="28" width="104" height="32" rx="6" fill="#162C49" stroke="#0F223B" stroke-width="2.5"/>
+    <!-- Center concealed zipper placket -->
+    <rect x="240" y="60" width="20" height="368" fill="#162C49" stroke="#0F223B" stroke-width="2"/>
+    <!-- Scotchlite 3M Reflective Bands -->
+    <rect x="142" y="220" width="216" height="22" fill="#E5E7EB" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="144" y="316" width="212" height="22" fill="#E5E7EB" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M52 264 L106 274 L102 296 L48 286 Z" fill="#E5E7EB" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M448 264 L394 274 L398 296 L452 286 Z" fill="#E5E7EB" stroke="#94A3B8" stroke-width="1.5"/>
+    <!-- Utility chest pockets -->
+    <rect x="160" y="138" width="60" height="62" rx="5" fill="#162C49" stroke="#0F223B" stroke-width="2"/>
+    <rect x="280" y="138" width="60" height="62" rx="5" fill="#162C49" stroke="#0F223B" stroke-width="2"/>
+    <!-- Pen slot -->
+    <line x1="176" y1="138" x2="176" y2="200" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <rect x="58" y="58" width="214" height="38" rx="10" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="1.5"/>
+  <text x="74" y="82" fill="#1C1917" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Japan Drill + Reflektif 5cm</text>
+  <rect x="564" y="494" width="178" height="44" rx="10" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="1.5"/>
+  <circle cx="588" cy="516" r="8" fill="#1E3A5F"/>
+  <circle cx="612" cy="516" r="8" fill="#C2410C"/>
+  <circle cx="636" cy="516" r="8" fill="#991B1B"/>
+  <circle cx="660" cy="516" r="8" fill="#3F3F46"/>
+  <text x="680" y="521" fill="#57534E" font-family="system-ui, sans-serif" font-size="13" font-weight="600">5 Warna</text>
+</svg>

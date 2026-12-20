@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#F5F1EA"/>
+  <rect x="32" y="32" width="736" height="536" rx="18" fill="#FAF8F4" stroke="#E5DFD5" stroke-width="2"/>
+  <g opacity="0.35" stroke="#D6CEC2" stroke-width="1" stroke-dasharray="4 6">
+    <line x1="80" y1="140" x2="720" y2="140"/>
+    <line x1="80" y1="300" x2="720" y2="300"/>
+    <line x1="80" y1="460" x2="720" y2="460"/>
+  </g>
+  <g transform="translate(170, 74)">
+    <ellipse cx="230" cy="436" rx="140" ry="15" fill="#DDD5C8" opacity="0.65"/>
+    <!-- T-Shirt Body -->
+    <path d="M138 56 L184 42 C202 68 258 68 276 42 L322 56 L418 142 L370 212 L318 176 L318 418 C318 424 313 428 307 428 L153 428 C147 428 142 424 142 418 L142 176 L90 212 L42 142 Z" fill="#C2410C" stroke="#7C2D12" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Neck rib -->
+    <path d="M180 42 C198 78 262 78 280 42" stroke="#7C2D12" stroke-width="11" stroke-linecap="round"/>
+    <path d="M180 42 C198 78 262 78 280 42" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
+    <!-- Back neck label -->
+    <rect x="214" y="64" width="32" height="10" rx="2" fill="#FFF7ED" opacity="0.9"/>
+    <!-- Screen print chest graphic -->
+    <rect x="176" y="148" width="108" height="108" rx="14" fill="#FFF7ED" opacity="0.16" stroke="#FFEDD5" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M204 202 L222 174 L240 202 L256 184" stroke="#FFFAF5" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="196" y1="224" x2="264" y2="224" stroke="#FFEDD5" stroke-width="3" stroke-linecap="round"/>
+    <line x1="208" y1="236" x2="252" y2="236" stroke="#FED7AA" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Sleeve & bottom hem overdeck stitch -->
+    <line x1="146" y1="414" x2="314" y2="414" stroke="#9A3412" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="56" y1="154" x2="96" y2="202" stroke="#9A3412" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="404" y1="154" x2="364" y2="202" stroke="#9A3412" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+  <rect x="58" y="58" width="184" height="38" rx="10" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="1.5"/>
+  <text x="74" y="82" fill="#1C1917" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Cotton Combed 24s</text>
+  <rect x="564" y="494" width="178" height="44" rx="10" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="1.5"/>
+  <circle cx="588" cy="516" r="8" fill="#C2410C"/>
+  <circle cx="612" cy="516" r="8" fill="#1C1917"/>
+  <circle cx="636" cy="516" r="8" fill="#F5F5F4" stroke="#D6D3D1"/>
+  <circle cx="660" cy="516" r="8" fill="#14532D"/>
+  <text x="680" y="521" fill="#57534E" font-family="system-ui, sans-serif" font-size="13" font-weight="600">8 Warna</text>
+</svg>
