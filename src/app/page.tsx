@@ -161,7 +161,7 @@ export default async function Home() {
                   className="group relative block overflow-hidden rounded-2xl border border-border bg-secondary"
                 >
                   <Image
-                    src="/images/seragam-pdh.svg"
+                    src="/images/seragam-pdh.webp"
                     alt="Kemeja Seragam Kerja PDH Drill"
                     width={480}
                     height={360}
@@ -181,7 +181,7 @@ export default async function Home() {
 
                 <div className="overflow-hidden rounded-2xl border border-border bg-secondary">
                   <Image
-                    src="/images/detail-bordir.svg"
+                    src="/images/detail-bordir.webp"
                     alt="Detail bordir komputer 12 jarum"
                     width={480}
                     height={300}
@@ -202,7 +202,7 @@ export default async function Home() {
                   className="group relative block overflow-hidden rounded-2xl border border-border bg-secondary"
                 >
                   <Image
-                    src="/images/jaket-bomber.svg"
+                    src="/images/jaket-bomber.webp"
                     alt="Jaket Bomber Komunitas Taslan"
                     width={480}
                     height={360}
@@ -225,7 +225,7 @@ export default async function Home() {
                   className="group relative block overflow-hidden rounded-2xl border border-border bg-secondary"
                 >
                   <Image
-                    src="/images/kaos-combed.svg"
+                    src="/images/kaos-combed.webp"
                     alt="Kaos Sablon Cotton Combed 24s"
                     width={480}
                     height={360}

@@ -7,7 +7,7 @@ export const CATALOG_CATEGORIES: CatalogCategory[] = [
     shortDesc:
       "Kemeja PDH, PDL lapangan, dan wearpack reflektif untuk kantor serta proyek.",
     moqLabel: "Mulai 24 pcs",
-    image: "/images/seragam-pdh.svg",
+    image: "/images/seragam-pdh.webp",
   },
   {
     id: "kaos-polo",
@@ -15,7 +15,7 @@ export const CATALOG_CATEGORIES: CatalogCategory[] = [
     shortDesc:
       "Kaos cotton combed 24s/30s sablon plastisol dan polo shirt bordir komputer.",
     moqLabel: "Mulai 24 pcs",
-    image: "/images/kaos-combed.svg",
+    image: "/images/kaos-combed.webp",
   },
   {
     id: "jaket-outerwear",
@@ -23,7 +23,7 @@ export const CATALOG_CATEGORIES: CatalogCategory[] = [
     shortDesc:
       "Jaket bomber waterproof, hoodie fleece tebal, dan rompi ripstop multi-saku.",
     moqLabel: "Mulai 20 pcs",
-    image: "/images/jaket-bomber.svg",
+    image: "/images/jaket-bomber.webp",
   },
   {
     id: "tas-merchandise",
@@ -31,7 +31,7 @@ export const CATALOG_CATEGORIES: CatalogCategory[] = [
     shortDesc:
       "Totebag kanvas marsoto dan seminar kit custom sablon untuk acara atau brand.",
     moqLabel: "Mulai 50 pcs",
-    image: "/images/totebag-kanvas.svg",
+    image: "/images/totebag-kanvas.webp",
   },
 ];
 
@@ -52,17 +52,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "10–14 hari kerja",
     images: [
       {
-        src: "/images/seragam-pdh.svg",
+        src: "/images/seragam-pdh.webp",
         alt: "Kemeja Seragam Kerja PDH Drill tampak depan",
         caption: "Tampak depan pola reguler PDH dua saku",
       },
       {
-        src: "/images/detail-bordir.svg",
+        src: "/images/detail-bordir.webp",
         alt: "Detail bordir komputer logo dada kemeja PDH",
         caption: "Aplikasi bordir komputer 12 jarum presisi",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan rantai dan overdeck",
         caption: "Konstruksi jahitan rantai & overdeck rapi",
       },
@@ -159,17 +159,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "7–10 hari kerja",
     images: [
       {
-        src: "/images/kaos-combed.svg",
+        src: "/images/kaos-combed.webp",
         alt: "Kaos Sablon Custom Cotton Combed 24s",
         caption: "Siluet reguler unisex Cotton Combed 24s",
       },
       {
-        src: "/images/detail-sablon.svg",
+        src: "/images/detail-sablon.webp",
         alt: "Detail sablon plastisol anti pecah",
         caption: "Sablon Plastisol & DTF warna solid tahan cuci",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan rantai pundak dan overdeck",
         caption: "Jahitan rantai pundak standar distro",
       },
@@ -272,17 +272,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "8–12 hari kerja",
     images: [
       {
-        src: "/images/polo-lacoste.svg",
+        src: "/images/polo-lacoste.webp",
         alt: "Polo Shirt Bordir Lacoste CVC Pique",
         caption: "Polo shirt pique kerah & manset list kombinasi",
       },
       {
-        src: "/images/detail-bordir.svg",
+        src: "/images/detail-bordir.webp",
         alt: "Detail bordir logo dada polo shirt",
         caption: "Bordir logo dada kanan/kiri rapat dan bersih",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan polo shirt",
         caption: "Jahitan belahan samping & overdeck rapi",
       },
@@ -368,17 +368,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "14–18 hari kerja",
     images: [
       {
-        src: "/images/jaket-bomber.svg",
+        src: "/images/jaket-bomber.webp",
         alt: "Jaket Bomber Komunitas Taslan Waterproof",
         caption: "Siluet jaket bomber saku lengan utility",
       },
       {
-        src: "/images/detail-bordir.svg",
+        src: "/images/detail-bordir.webp",
         alt: "Detail bordir patch emblem jaket bomber",
         caption: "Bordir langsung atau patch velcro custom",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan kuat pada jaket outerwear",
         caption: "Jahitan tindas rapi & resleting YKK",
       },
@@ -471,17 +471,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "12–16 hari kerja",
     images: [
       {
-        src: "/images/hoodie-fleece.svg",
+        src: "/images/hoodie-fleece.webp",
         alt: "Hoodie Custom Cotton Fleece Heavyweight",
         caption: "Hoodie boxy/reguler dengan double-layer hood",
       },
       {
-        src: "/images/detail-sablon.svg",
+        src: "/images/detail-sablon.webp",
         alt: "Detail sablon pada hoodie fleece",
         caption: "Cocok untuk sablon plastisol maupun bordir towel",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan overdeck hoodie",
         caption: "Jahitan overdeck rapi & bartack saku kanguru",
       },
@@ -571,17 +571,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "10–14 hari kerja",
     images: [
       {
-        src: "/images/rompi-lapangan.svg",
+        src: "/images/rompi-lapangan.webp",
         alt: "Rompi Lapangan Ripstop Multi-Saku",
         caption: "Rompi lapangan 4 saku cargo + pita reflektif",
       },
       {
-        src: "/images/detail-bordir.svg",
+        src: "/images/detail-bordir.webp",
         alt: "Detail bordir dan patch velcro rompi",
         caption: "Tersedia bordir langsung atau patch velcro",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan penguat saku rompi",
         caption: "Jahitan bartack pada sudut saku cargo",
       },
@@ -676,17 +676,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "7–10 hari kerja",
     images: [
       {
-        src: "/images/totebag-kanvas.svg",
+        src: "/images/totebag-kanvas.webp",
         alt: "Totebag Kanvas Marsoto Custom Sablon",
         caption: "Totebag 34×40 cm dengan penguat tali jahitan X-box",
       },
       {
-        src: "/images/detail-sablon.svg",
+        src: "/images/detail-sablon.webp",
         alt: "Detail sablon logo pada totebag kanvas",
         caption: "Sablon tajam 1–3 warna atau DTF full-color",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan dalam totebag",
         caption: "Obras dalam rapat + opsi resleting penutup",
       },
@@ -782,17 +782,17 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     leadTimeDays: "12–16 hari kerja",
     images: [
       {
-        src: "/images/wearpack-safety.svg",
+        src: "/images/wearpack-safety.webp",
         alt: "Wearpack Safety Reflektif Proyek",
         caption: "Atasan wearpack kombinasi warna + scotchlite 5 cm",
       },
       {
-        src: "/images/detail-jahitan.svg",
+        src: "/images/detail-jahitan.webp",
         alt: "Detail jahitan double stitch wearpack",
         caption: "Jahitan double-stitch kuat di titik beban",
       },
       {
-        src: "/images/detail-bordir.svg",
+        src: "/images/detail-bordir.webp",
         alt: "Detail bordir logo K3 dan perusahaan",
         caption: "Bordir logo K3, bendera, dan identitas perusahaan",
       },
